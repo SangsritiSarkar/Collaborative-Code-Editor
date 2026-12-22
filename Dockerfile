@@ -19,7 +19,7 @@ ARG BUILD_ENV=git
 # release instead of the pinned one.
 ARG PnpmVersion=12.4.2
 
-FROM node:24-alpine AS adminbuild
+FROM node:26-alpine AS adminbuild
 ARG PnpmVersion
 # Install pnpm directly via npm (rather than via corepack) so the same
 # image recipe keeps working on Node 25+, where corepack has been
@@ -36,7 +36,7 @@ RUN pnpm install
 RUN pnpm run build:ui
 
 
-FROM node:24-alpine AS build
+FROM node:26-alpine AS build
 ARG PnpmVersion
 LABEL maintainer="Etherpad team, https://github.com/ether/etherpad"
 

@@ -617,8 +617,8 @@ importers:
         specifier: ^10.17.0
         version: 10.17.0(supports-color@8.1.1)
       eslint-config-etherpad:
-        specifier: ^5.0.4
-        version: 5.0.4(eslint@10.17.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@7.0.2)
+        specifier: ^5.0.5
+        version: 5.0.5(eslint@10.17.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@7.0.2)
       etherpad-cli-client:
         specifier: ^4.0.3
         version: 4.0.3(supports-color@8.1.1)
@@ -3242,8 +3242,8 @@ packages:
     peerDependencies:
       eslint: '>=6.0.0'
 
-  eslint-config-etherpad@5.0.4:
-    resolution: {integrity: sha512-4R1ayHPd2T+hbR6dMr5XMxGwBrefLqVCApst3ivejbFodOUbefxnzw53C1kXW9q1lkcxEErvVZbLkOlt9TR9Vw==}
+  eslint-config-etherpad@5.0.5:
+    resolution: {integrity: sha512-E9+cUMD2cexc1+ggh3/EYglRJouDBIbrPHF11jnnqZSY/tcE9/A3WN3Ry3Hta/dbiPQaD2mchaPyWN5Gbn3u4g==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
     peerDependencies:
       eslint: ^8.57.0 || ^9.0.0 || ^10.0.0
@@ -8559,7 +8559,7 @@ snapshots:
       eslint: 10.17.0(supports-color@8.1.1)
       semver: 7.8.6
 
-  eslint-config-etherpad@5.0.4(eslint@10.17.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@7.0.2):
+  eslint-config-etherpad@5.0.5(eslint@10.17.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@7.0.2):
     dependencies:
       '@eslint/eslintrc': 3.3.7(supports-color@8.1.1)
       '@eslint/js': 9.39.5
